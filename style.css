@@ -1,0 +1,783 @@
+@import url("https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Hind+Madurai:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.header {
+  background: hsla(340, 58%, 88%, 0.3);
+}
+
+.nav_content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 10px;
+}
+
+.nav_list {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #150101;
+  transition: 0.3s;
+}
+
+.nav_list li:hover {
+  font-family: Roboto;
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #d23166;
+  cursor: pointer;
+}
+
+.nav_btn {
+  font-family: Roboto;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  padding: 14px 50px;
+  border-radius: 5px;
+  border: none;
+  color: white;
+  background: #d23166;
+}
+
+.nav_btn:hover {
+  background: #b81d52;
+}
+
+.hero_content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.hero_left h3 {
+  margin-top: 196px;
+  font-family: Roboto;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 10%;
+  color: #0f0101;
+}
+
+.hero_left h1 {
+  font-family: Fredoka;
+  font-weight: 600;
+  font-size: 57.33px;
+
+  line-height: 121%;
+  letter-spacing: 0%;
+  color: #0f0101;
+}
+
+.hero_left h1 span {
+  color: #d64574;
+}
+
+.hero_left p {
+  margin-top: 35px;
+  margin-bottom: 50px;
+  font-family: Hind Madurai;
+  font-weight: 400;
+  font-size: 18px;
+
+  line-height: 27px;
+  letter-spacing: 0%;
+  color: hsla(0, 88%, 3%, 0.6);
+}
+
+.hero_left button {
+  margin-bottom: 213px;
+}
+
+.hero_right {
+  display: flex;
+  align-items: center;
+}
+
+.hero_right img {
+  width: 100%;
+}
+
+.services {
+  width: 100%;
+  background-color: #ffffff;
+  /* To‘liq oq fon */
+  padding: 60px 0;
+}
+
+.services .container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  /* 4 ta ustun */
+  gap: 30px;
+}
+
+.service-card {
+  margin-top: 93px;
+  margin-bottom: 94px;
+  width: 250px;
+  height: 200px;
+  background: #fff;
+  border: 1px solid #f0f0f0;
+  border-radius: 10px;
+  text-align: center;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.service-card img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  margin-bottom: 15px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.service-card h3 {
+  font-family: Hind Madurai;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+
+}
+
+.service-card p {
+  margin-top: 10px;
+  font-family: Hind Madurai;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: hwb(0 0% 100% / 0.60);
+}
+
+.order_content {
+  display: flex;
+  /* Chap va o‘ng bloklarni yonma-yon qiladi */
+  justify-content: space-between;
+  /* Ikkala blok orasini maksimal masofaga yoyadi */
+  align-items: center;
+  /* Vertikal o‘rtaga tekislaydi */
+  gap: 20px;
+  /* Chap va o‘ng orasidagi bo‘shliq */
+  padding: 40px 0;
+  /* Yuqoridan va pastdan bo‘sh joy */
+}
+
+.order_left {
+  flex: 1;
+  /* Chap blok kengligini moslashuvchan qiladi */
+}
+
+.order_left h1 {
+  width: 300px;
+  /* Kenglikni belgilab beramiz */
+  word-break: break-word;
+  /* Matnni so'z bo'lib ajratadi */
+  font-family: "Hind Madurai", sans-serif;
+  /* Sarlavha uchun shrift */
+  font-weight: 600;
+  /* Qalin shrift */
+  font-size: 44px;
+  /* Sarlavha o‘lchami */
+  line-height: 1.1;
+  /* Satrlar orasidagi balandlik */
+  margin-bottom: 20px;
+  /* Pastdan bo‘sh joy */
+}
+
+.order_left p {
+  font-family: "Roboto", sans-serif;
+  /* Matn uchun shrift */
+  font-size: 16px;
+  /* Matn o‘lchami */
+  line-height: 1.5;
+  /* Matnning balandligi */
+  margin-bottom: 20px;
+  /* Pastdan bo‘sh joy */
+  color: lab(1.66% 6.2 2.18 / 60%);
+  /* rang berilgan joy */
+}
+
+.order_left button {
+  font-family: "Roboto", sans-serif;
+  /* Tugma shrift */
+  font-weight: 600;
+  /* Qalin shrift */
+  font-size: 16px;
+  /* Tugma matni o‘lchami */
+  padding: 14px 50px;
+  /* Ichki bo‘shliq (yuqori-past / chap-o‘ng) */
+  border-radius: 5px;
+  /* Tugma burchaklarini yumaloqlash */
+  border: none;
+  /* Chiziqsiz tugma */
+  color: #fff;
+  /* Matn rangi oq */
+  background: #d23166;
+  /* Tugma foni pushti */
+  cursor: pointer;
+  /* Hoverda ko‘rsatkich qo‘lga aylanadi */
+}
+
+.order_left button:hover {
+  background: #b81d52;
+  /* Hover qilganda fon rangi to‘q pushti bo‘ladi */
+}
+
+.order_right {
+  flex: 1;
+  /* O‘ng blok kengligini moslashuvchan qiladi */
+  text-align: right;
+  /* Ichidagi rasmni o‘ngga chiqaradi */
+}
+
+.order_right img {
+  max-width: 100%;
+  /* Rasmning maksimal kengligi konteynerdan oshmaydi */
+  height: auto;
+  /* Rasm nisbatini saqlaydi */
+}
+
+.products {
+  background: #fff;
+  padding: 80px 0;
+  text-align: center;
+}
+
+/* Title */
+.products_title {
+  font-family: "Fredoka", sans-serif;
+  font-size: 36px;
+  font-weight: 600;
+  margin-bottom: 40px;
+  color: #150101;
+}
+
+/* Tabs */
+.products_tabs {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 0;
+  margin-bottom: 80px;
+  font-family: "Roboto", sans-serif;
+  font-size: 14px;
+  color: #150101;
+}
+
+.products_tabs li {
+  position: relative;
+  padding-bottom: 6px;
+  cursor: pointer;
+}
+
+.products_tabs li.is-active,
+.products_tabs li:hover {
+  color: #d23166;
+  font-weight: 700;
+}
+
+.products_tabs li.is-active::after,
+.products_tabs li:hover::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 30px;
+  height: 3px;
+  background: #d23166;
+  border-radius: 2px;
+  transform: translateX(-50%);
+}
+
+/* Product rows */
+.product_row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  margin-bottom: 100px;
+  text-align: left;
+}
+
+.product_row:nth-of-type(even) {
+  flex-direction: row-reverse;
+}
+
+/* Info (h1 va p) */
+.product_info {
+  max-width: 400px;
+  flex: 1 1 300px;
+}
+
+.product_info h1 {
+  font-family: "Hind Madurai", sans-serif;
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #150101;
+}
+
+.product_info p {
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  margin-bottom: 20px;
+  color: rgba(0, 0, 0, 0.6);
+}
+
+/* Narxlar */
+.price {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 12px;
+}
+
+.new_price {
+  font-size: 20px;
+  font-weight: 700;
+  color: #000;
+  font-family: Hind Madurai;
+  font-weight: 500;
+  font-size: 26px;
+  line-height: 100%;
+  letter-spacing: 0%;
+
+}
+
+.old_price {
+  font-family: Hind Madurai;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-decoration: line-through;
+  color: gray;
+
+}
+
+/* Rasm kartasi */
+.product_card {
+  flex: 1 1 300px;
+  max-width: 500px;
+}
+
+.product_card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+}
+
+/* Button */
+.product_btn {
+  padding: 12px 36px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #fff;
+  background: #d23166;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.product_btn:hover {
+  background: #b81d52;
+}
+
+
+/*Anaqa xaf bor */
+.testimonial-section {
+  padding: 60px 20px;
+  background: #fff;
+  display: flex;
+  justify-content: center;
+}
+
+.testimonial-content {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  /* faqat bitta gap */
+  max-width: 1000px;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+/* Chap blok */
+.text-part {
+  flex: 1;
+  min-width: 300px;
+}
+
+/* Foydalanuvchi rasm va ism */
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.user-text h3 {
+  font-size: 18px;
+  margin: 0;
+}
+
+.user-text .nationality {
+  font-size: 12px;
+  color: gray;
+  margin-top: 4px;
+}
+
+/* Iqtibos matni */
+.quote {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0;
+  color: rgba(51, 51, 51, 0.7);
+  /* yaxshi ko‘rinish uchun */
+}
+
+.quote-left,
+.quote-right {
+  color: orange;
+  font-size: 22px;
+  vertical-align: top;
+}
+
+/* Rasm o‘ngda */
+.image-part img {
+  width: 470px;
+  max-width: 100%;
+}
+
+.sec_eleven {
+  background: #fef3f6;
+  padding: 80px 20px;
+  font-family: 'Inter', sans-serif;
+}
+
+.order-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 60px;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.icecream-img {
+
+  width: 100%;
+  border-radius: 20px;
+}
+
+.price-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.dots {
+  display: flex;
+  gap: 6px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  background: #ddd;
+  border-radius: 50%;
+}
+
+.dot.active {
+  background: #e60073;
+}
+
+.price {
+  font-weight: bold;
+  color: #e60073;
+}
+
+/* Matn bloki */
+.order-text {
+  max-width: 500px;
+}
+
+.order-text h1 {
+  margin-bottom: 20px;
+  font-family: Roboto;
+  font-weight: 500;
+  font-size: 44.2px;
+  line-height: 100%;
+  letter-spacing: 0%;
+
+
+}
+
+.order-text {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.steps {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 30px;
+}
+
+.steps li {
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  margin-bottom: 14px;
+  font-weight: 500;
+}
+
+.steps img {
+  width: 24px;
+  margin-right: 12px;
+}
+
+.app-buttons img {
+  height: 77px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.description {
+  margin-bottom: 20px;
+  margin-top: 20px;
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 1%;
+
+}
+
+.ask-question {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #fff;
+  text-align: center;
+  font-family: 'Arial', sans-serif;
+}
+
+.ask-question .container {
+  max-width: 700px;
+  width: 100%;
+  padding: 0 20px;
+}
+
+.ask-question h2 {
+  margin-bottom: 28px;
+  font-family: Roboto;
+  font-weight: 500;
+  font-size: 44px;
+
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  line-height: 1.2;
+}
+
+.input-group {
+  display: flex;
+  justify-content: center;
+  background: #fafafa;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.05);
+}
+
+.input-group input {
+  flex: 1;
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  border: none;
+  padding: 16px;
+  font-size: 16px;
+  background: #fafafa;
+}
+
+.input-group button {
+  background: #d43b6c;
+  color: white;
+  border: none;
+  padding: 0 30px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.input-group button:hover {
+  background: #b92f5a;
+}
+
+.footer {
+  background: #0a0707;
+  padding: 60px 40px;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.footer-left {
+  flex: 1;
+  min-width: 220px;
+}
+
+.footer-logo {
+  width: 100px;
+  margin-bottom: 10px;
+}
+
+.footer-left p {
+  margin-bottom: 25px;
+  width: 207px;
+  color: #fff;
+  font-size: 13px;
+  margin-bottom: 15px;
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 140%;
+  letter-spacing: 1%;
+}
+
+.social-icons a {
+  margin-right: 10px;
+}
+
+.social-icons img {
+  width: 20px;
+  height: 20px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 60px;
+  flex: 2;
+  min-width: 200px;
+}
+
+.footer-links div {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-links a {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 100%;
+  letter-spacing: 0%;
+
+  color: #ccc;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+.footer-newsletter {
+  flex: 1;
+  min-width: 240px;
+}
+
+.footer-newsletter h4 {
+  margin-bottom: 10px;
+  font-family: Roboto;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.newsletter-form {
+  display: flex;
+  border: 1px solid #d23d6c;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.newsletter-form input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #fff;
+}
+
+.newsletter-form button {
+  background: #d23d6c;
+  color: #FFFFFF;
+  border: none;
+  padding: 0 20px;
+  cursor: pointer;
+}
+
+.payments img {
+  width: 18.77719497680664;
+}
